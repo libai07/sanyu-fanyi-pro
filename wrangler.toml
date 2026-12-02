@@ -1,0 +1,9 @@
+# 三语翻译 · Pro — Cloudflare Pages 配置
+name = "sanyu-fanyi-pro"
+compatibility_date = "2026-05-03"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./public"
+
+# 全部参数写死在 src/lib/config.js，这里不需要任何 [vars]。
+# 唯一需要配的是密钥：Dashboard → Settings → Variables and Secrets → Production
+#   GEMINI_API_KEY = Google AI Studio API Key（类型选 Secret）
